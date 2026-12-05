@@ -1,0 +1,16 @@
+name: Skill feedback
+description: Report a confusing result or suggest an improvement (DE/EN).
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Skill, client/version, and what happened
+      description: Use a fictional or redacted example. Do not paste credentials, private links, customer data, or sensitive outputs.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
