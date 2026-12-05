@@ -14,4 +14,10 @@ Open [the skill](skills/workflow-change-review/SKILL.md) and [the fictional exam
 Neither the skill nor an example grants new access, overrides approvals or authorizes changes.
 
 ## Website Launch Check DE/EU
-Review a public site or shop before launch. The skill separates browser evidence from open legal questions; it does not certify compliance. Open [the skill](skills/website-launch-check-de-eu/SKILL.md) or [the official-source reference map](skills/website-launch-check-de-eu/references/de-eu.md). Install either skill independently.
+Review a public site or shop before launch. The skill separates browser evidence from open legal questions; it does not certify compliance. Open [the skill](skills/website-launch-check-de-eu/SKILL.md) or [the official-source reference map](skills/website-launch-check-de-eu/references/de-eu.md). Each skill can be installed independently.
+
+## Project Governance Review
+Review project decisions against current authoritative records, apply only approved record changes, and hand work off without losing constraints or exposing private material. Open [the skill](skills/project-governance-review/SKILL.md) and [the fictional example](skills/project-governance-review/examples/release-gate.md).
+
+## Second Brain Intake Review
+Review captured material before it enters a knowledge base. Search first, then propose an update, link, new note, or hold. Open [the skill](skills/second-brain-intake-review/SKILL.md) and [the fictional example](skills/second-brain-intake-review/examples/intake.md).
